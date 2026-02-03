@@ -1,0 +1,8 @@
+C:\Users\ACT-STUDENT\Desktop\Mier_ACtivity7\Mier_Inserting Nodes with Exception Handling\Mier_Inserting Nodes with Exception Handling\bin\Debug\Mier_Inserting Nodes with Exception Handling.exe.config
+C:\Users\ACT-STUDENT\Desktop\Mier_ACtivity7\Mier_Inserting Nodes with Exception Handling\Mier_Inserting Nodes with Exception Handling\bin\Debug\Mier_Inserting Nodes with Exception Handling.exe
+C:\Users\ACT-STUDENT\Desktop\Mier_ACtivity7\Mier_Inserting Nodes with Exception Handling\Mier_Inserting Nodes with Exception Handling\bin\Debug\Mier_Inserting Nodes with Exception Handling.pdb
+C:\Users\ACT-STUDENT\Desktop\Mier_ACtivity7\Mier_Inserting Nodes with Exception Handling\Mier_Inserting Nodes with Exception Handling\obj\Debug\Mier_Inserting Nodes with Exception Handling.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\Mier_ACtivity7\Mier_Inserting Nodes with Exception Handling\Mier_Inserting Nodes with Exception Handling\obj\Debug\Mier_Inserting Nodes with Exception Handling.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\Mier_ACtivity7\Mier_Inserting Nodes with Exception Handling\Mier_Inserting Nodes with Exception Handling\obj\Debug\Mier_Inserting Nodes with Exception Handling.exe
+C:\Users\ACT-STUDENT\Desktop\Mier_ACtivity7\Mier_Inserting Nodes with Exception Handling\Mier_Inserting Nodes with Exception Handling\obj\Debug\Mier_Inserting Nodes with Exception Handling.pdb
+C:\Users\ACT-STUDENT\Desktop\Mier_ACtivity7\Mier_Inserting Nodes with Exception Handling\Mier_Inserting Nodes with Exception Handling\obj\Debug\Mier_Inserting Nodes with Exception Handling.exe.config
